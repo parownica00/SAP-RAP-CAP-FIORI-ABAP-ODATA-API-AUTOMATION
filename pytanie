@@ -1,0 +1,17 @@
+z ostatniej rozmowy z Krystianem rozumiem, że mamy mieć dostęp do Cloud Abap w BTP NTT. Prosiłbym Was o informacje czy takie dostępy posiadacie - jeśli nie prosiłbym Was o napisanie do SolutionFactory-solutions-de@bs.nttdata.com
+o dostęp do :
+ABAP Cloud
+https://ad0fb5da-407f-461e-97e6-f5d5292ab170.abap-web.eu10.hana.ondemand.com/ 
+oraz do 
+Process Automation:
+https://ndbs-build.eu10.build.cloud.sap/
+ 
+Wydaje mi się, że najlepszym rozwiązaniem do Public Cloud (jak i nawet do Private) jest wlasnie SAP BUILD PROCESS AUTOMATION - gdzie bez żadnych zbędnych ceregieli obszernego dewelopmentu - łatwo jest podpiąć standardowe API ( znajdziemy je w API HUB : https://api.sap.com/  - podpinając właściwą domenę serwera .
+Na przykład mamy API : https://api.sap.com/api/OP_API_PRODUCTION_ORDER_2_SRV_0001/overview
+Zlecenie produkcyjne 
+gdzie mamy API reference i tak dalej .. podpiamy i możemy nawet z poizomu tej strony podpiąć nasz environment i przetestować funkcjonlanośc ... ale
+takze mamy w header-rze SAP BUILD :
+i gotowe rozwiazania już do podpięcia np do automatyzacji 
+gdzie taki proces mozemy podpiac w naszym build ( ntt )  :
+gdzie obecnie dodalem do procesu autoamtyzacji ... i tu mamy zabawe
+tu mozna podpiac nastepny triger w postaci dodatkowej funkcji czy obiektu 
